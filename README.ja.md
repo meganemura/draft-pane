@@ -4,11 +4,11 @@
 
 [![test](https://github.com/meganemura/draft-pane/actions/workflows/test.yml/badge.svg)](https://github.com/meganemura/draft-pane/actions/workflows/test.yml)
 
-Claude Code の plugin（mod）である。skill の `draft-pane:draft` は、頼まれた下書きを Claude に
-ブロックの中へ書かせる。ペインは、まだ返事をしていない最新の下書きを表示する。利用者は、範囲をドラッグして
-コメントを書く、下書き全体に 1 つコメントを書く、または承認する。1 回の Submit で、すべてのコメントを、
-各範囲を引用した 1 つのプロンプトとして送る。目的は、その場でフィードバックを返し、往復の回数を減らすこと
-である。
+draft-pane は Claude Code のプラグイン（mod）である。
+`draft-pane:draft` スキルを使うと、Claude が依頼された下書きをブロック内に書き、未回答の下書きのうち最新のものがペインに表示される。
+範囲をドラッグしてコメントを付けたり、下書き全体にコメントを 1 件付けたり、そのまま承認したりできる。
+Submit を一度押すと、各範囲の引用とすべてのコメントが 1 つのプロンプトにまとまって送信される。
+その場でまとめてフィードバックを返すことで、やり取りの回数を減らせる。
 
 ## 見た目
 
